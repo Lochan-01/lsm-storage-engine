@@ -1,0 +1,6 @@
+out/
+out-test/
+*.jar
+!lib/*.jar
+data/
+logs/
